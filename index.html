@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Papa!</title>
+<style>
+  body {
+    margin: 0;
+    background: linear-gradient(135deg, #ff9a9e, #fecfef, #fecfef);
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+  }
+  .card {
+    background: white;
+    border-radius: 25px;
+    padding: 35px;
+    max-width: 450px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    position: relative;
+    overflow: hidden;
+  }
+  .confetti {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: gold;
+    animation: fall 3s linear infinite;
+  }
+  @keyframes fall {
+    0% { transform: translateY(-100px) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(500px) rotate(360deg); opacity: 0; }
+  }
+  .pic {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #ff6b6b;
+    margin-bottom: 15px;
+  }
+  .big-greeting {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: #ff6b6b;
+    margin: 10px 0;
+    text-shadow: 2px 2px 0px #ffe66d;
+  }
+  .sub-greeting {
+    font-size: 1.3rem;
+    color: #4a4a4a;
+    margin-bottom: 20px;
+  }
+  .message {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #333;
+    background: #fff3cd;
+    padding: 20px;
+    border-radius: 15px;
+    border-left: 5px solid #ffc107;
+  }
+  .from {
+    margin-top: 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #ff6b6b;
+  }
+</style>
+</head>
+<body>
+
+<!-- confetti effect -->
+<div class="confetti" style="left:10%; animation-delay:0s; background:#ff6b6b"></div>
+<div class="confetti" style="left:30%; animation-delay:1s; background:#4ecdc4"></div>
+<div class="confetti" style="left:50%; animation-delay:0.5s; background:#ffe66d"></div>
+<div class="confetti" style="left:70%; animation-delay:1.5s; background:#ff6b6b"></div>
+<div class="confetti" style="left:90%; animation-delay:0.2s; background:#4ecdc4"></div>
+
+<div class="card">
+  <img src="FB_IMG_1785026244523.jpg" alt="My Dad" class="pic">
+  
+  <div class="big-greeting">HAPPY BIRTHDAY!</div>
+  <div class="sub-greeting">To the World's Best Dad ❤️</div>
+  
+  <div class="message">
+    <b>Paps,</b><br><br>
+    On your special day, I just want to say THANK YOU. 
+    Thank you for being my strength, my teacher, and my protector.
+    All the hard work and love you give to our family means the world to me.<br><br>
+    I pray for your good health and long life. 
+    You deserve all the happiness in the world today and always.<br><br>
+    Enjoy your day, Paps! 🎉🎂
+  </div>
+  
+  <div class="from">With all my love, <br> Your Son</div>
+</div>
+
+</body>
+</html>
